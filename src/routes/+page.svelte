@@ -63,7 +63,7 @@
       <h1 class="select-none cursor-default text-7xl md:text-9xl font-black tracking-tighter text-white animate-pulse-subtle">
         ZEQLOUS
       </h1>
-      <p class="text-xs md:text-sm uppercase tracking-[0.5em] text-zinc-500 font-medium mt-4">
+      <p class="select-none cursor-default text-xs md:text-sm uppercase tracking-[0.5em] text-zinc-500 font-medium mt-4">
         Do it. Then do it faster.
       </p>
     </header>
@@ -123,6 +123,10 @@
     background-clip: text;
     color: transparent;
     animation: shine 6s linear infinite;
+
+    /* THE BACKLIGHT GLOW */
+    filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.4)) 
+            drop-shadow(0 0 30px rgba(255, 255, 255, 0.2));
   }
 
   @keyframes shine {

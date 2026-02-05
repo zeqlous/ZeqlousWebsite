@@ -33,11 +33,11 @@
     on:mousemove={handleMouseMove}
     on:mouseleave={resetStyles}
     style="transform: rotateX({$rotateX}deg) rotateY({$rotateY}deg);"
-    class="group w-full h-full p-8 bg-zinc-900/50 border border-zinc-800 rounded-4xl relative transition-shadow duration-500 hover:shadow-[0_0_50px_-12px_rgba(59,130,246,0.3)] overflow-hidden"
+    class="group w-full h-full p-8 bg-zinc-900/50 border border-zinc-800 rounded-4xl relative transition-shadow duration-500 hover:shadow-[0_0_50px_-12px_rgba(236,72,153,0.3)]"
   >
 
   <div class="pointer-events-none absolute inset-0 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-       style="background: radial-gradient(400px circle at var(--x) var(--y), rgba(255,255,255,0.1), transparent 40%);">
+       style="background: radial-gradient(400px circle at var(--x) var(--y), rgba(236,72,153,0.4), transparent 40%);">
   </div>
 
   <div class="relative z-20 h-full w-full">
