@@ -27,7 +27,7 @@ This project was made simply as a passion project and to have something presenta
 
 1.  **Clone the repo**:
     ```bash
-    git clone [https://github.com/yourusername/zeqlous-portfolio.git](https://github.com/yourusername/zeqlous-portfolio.git)
+    git clone [https://github.com/zeqlous/ZeqlousWebsite.git](https://github.com/zeqlous/ZeqlousWebsite.git)
     ```
 
 2.  **Install dependencies**:
@@ -42,3 +42,4 @@ This project was made simply as a passion project and to have something presenta
 
 ---
 *Developed by ZEQLOUS with heavy use of Google Gemini (appx. 20% user-code, 80% AI) (assume I overestimated my contribution)*
+*Less AI will be used throughout development as I learn Svelte*
