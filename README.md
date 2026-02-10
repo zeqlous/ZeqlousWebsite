@@ -27,7 +27,7 @@ This project was made simply as a passion project and to have something presenta
 
 1.  **Clone the repo**:
     ```bash
-    git clone [https://github.com/zeqlous/ZeqlousWebsite.git](https://github.com/zeqlous/ZeqlousWebsite.git)
+    git clone https://github.com/zeqlous/ZeqlousWebsite.git
     ```
 
 2.  **Install dependencies**:
