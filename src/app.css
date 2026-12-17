@@ -1,39 +1,53 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-:root {
-  background-color: #09090b; /* zinc-950 */
-  color: #fafafa;
+@theme {
+	--font-mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+	--color-sea: #7dd3fc;
+	--color-glow: #5eead4;
+}
+
+html {
+	background: #01060c;
+	color: #e2e8f0;
+	scroll-behavior: smooth;
 }
 
 body {
-  background-color: var(--background);
-  color: var(--foreground);
-  font-family: 'Inter', system-ui, sans-serif;
-  -webkit-font-smoothing: antialiased; /* sharp font */
+	font-family: system-ui, 'Segoe UI', sans-serif;
+	-webkit-font-smoothing: antialiased;
 }
 
-.glass {
-  background: rgba(23, 23, 23, 0.6);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
 }
 
-/* Extreme scrollbar hide for Chromium/Brave/Safari */
-html, body {
-  scrollbar-width: none; /* Firefox */
-  -ms-overflow-style: none; /* IE/Edge */
+/* translucent "dive computer" panel */
+.panel {
+	background: rgb(2 12 24 / 0.55);
+	backdrop-filter: blur(6px);
+	border: 1px solid rgb(125 211 252 / 0.15);
+	border-radius: 0.75rem;
 }
 
-::-webkit-scrollbar {
-  display: none !important;
-  width: 0 !important;
-  height: 0 !important;
-  background: transparent !important;
+.hud-btn {
+	font-family: var(--font-mono);
+	font-size: 0.75rem;
+	padding: 0.35rem 0.75rem;
+	border: 1px solid rgb(125 211 252 / 0.3);
+	border-radius: 999px;
+	background: rgb(2 12 24 / 0.6);
+	color: var(--color-sea);
+	cursor: pointer;
+}
+.hud-btn:hover,
+.hud-btn[aria-pressed='true'] {
+	background: rgb(125 211 252 / 0.15);
 }
 
-::-webkit-scrollbar-thumb, 
-::-webkit-scrollbar-track {
-  background: transparent !important;
-  border: none !important;
+a:focus-visible,
+button:focus-visible {
+	outline: 2px solid var(--color-glow);
+	outline-offset: 2px;
 }

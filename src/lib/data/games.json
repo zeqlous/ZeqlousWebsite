@@ -1,0 +1,16 @@
+[
+  { "name": "Apex Legends", "hours": 2000, "platform": "PC", "rank": "Masters x5", "featured": true, "take": "" },
+  { "name": "Minecraft (Bedrock PvP)", "hours": 2400, "platform": "Bedrock", "rank": "Hive SkyWars #3 monthly", "featured": true, "take": "" },
+  { "name": "Deep Rock Galactic", "hours": 800, "platform": "PC", "featured": true, "take": "" },
+  { "name": "Destiny 1 & 2", "hours": 900, "platform": "PS4 + PC", "note": "~600h PS4, 300h Steam", "featured": true, "take": "" },
+  { "name": "LEGO games (28 titles)", "hours": 700, "platform": "PC", "rank": "All 100%", "featured": true, "take": "" },
+  { "name": "Subnautica / Below Zero / 2", "platform": "PC", "take": "" },
+  { "name": "Undertale", "platform": "PC", "take": "" },
+  { "name": "Deltarune", "platform": "PC", "note": "Paused at the end of Chapter 2", "take": "" },
+  { "name": "Risk of Rain 2", "platform": "PC", "take": "" },
+  { "name": "No, I'm not a Human", "platform": "PC", "take": "" },
+  { "name": "Grounded", "platform": "PC", "take": "" },
+  { "name": "Terraria", "platform": "PC", "take": "" },
+  { "name": "Stardew Valley", "platform": "PC", "take": "" },
+  { "name": "Getting Over It", "platform": "PC", "rank": "Beaten 50 times", "take": "" }
+]
