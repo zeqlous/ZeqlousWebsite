@@ -1,0 +1,58 @@
+{
+  "name": "Aiden Oltman",
+  "handle": "ZEQLOUS",
+  "tagline": "Do it. Then do it faster.",
+  "role": "Software Engineering student @ University of Nebraska-Lincoln ('29)",
+  "lookingFor": "Looking for a software engineering internship.",
+  "about": [
+    "B.S. Software Engineering at UNL, 3.73 GPA.",
+    "Focused on full-stack web, backend engineering, and data systems.",
+    "Started with a Java course in high school; now building personal and portfolio apps, increasingly with agentic coding tools."
+  ],
+  "skills": {
+    "Languages": ["Java", "Python", "SQL", "JavaScript", "TypeScript", "HTML/CSS"],
+    "Frameworks & data": ["React", "Svelte", "Kivy", "MySQL", "Firebase Firestore", "REST APIs"],
+    "Tools": ["Git", "GitHub Actions", "Maven", "JUnit"]
+  },
+  "projects": [
+    {
+      "name": "Cork",
+      "blurb": "Real-time marketplace board rebuilt in React + TypeScript with typed Firestore models, live sync, and CI/CD to GitHub Pages.",
+      "tags": ["TypeScript", "React", "Firestore"],
+      "repo": "https://github.com/zeqlous/Cork",
+      "demo": "https://zeqlous.github.io/Cork/"
+    },
+    {
+      "name": "Pack-Opener",
+      "blurb": "Weighted-probability loot pack simulator with rarity tiers and live inventory state.",
+      "tags": ["JavaScript", "HTML", "CSS"],
+      "repo": "https://github.com/zeqlous/Pack-Opener",
+      "demo": "https://zeqlous.github.io/Pack-Opener/"
+    },
+    {
+      "name": "Burn Plan Evaluator",
+      "blurb": "Rule-based engine validating burn plans against 10+ weather and safety constraints; 100% statement coverage in JUnit. Team of 6, private.",
+      "tags": ["Java", "Maven", "JUnit"]
+    },
+    {
+      "name": "EcoGuardian",
+      "blurb": "Kivy app pulling NASA EONET and OpenAQ data into a 9-table MySQL schema to score environmental health 0-100. Team of 4, private.",
+      "tags": ["Python", "Kivy", "MySQL"]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/zeqlous",
+    "linkedin": "https://linkedin.com/in/aidenoltman",
+    "email": "aidenoltman@gmail.com"
+  },
+  "athletics": [
+    { "sport": "Swimming", "note": "The one I actually cared about." },
+    { "sport": "Track", "note": "" },
+    { "sport": "Cross-country", "note": "" }
+  ],
+  "languages": [
+    { "code": "EN", "name": "English", "level": "Native", "blurb": "I build things, play way too many games, and swim." },
+    { "code": "ES", "name": "Español", "level": "Conversational-ish (5 years)", "blurb": "Construyo cosas, juego demasiados videojuegos y nado." },
+    { "code": "PT", "name": "Português", "level": "Reading, barely", "blurb": "Eu construo coisas, jogo videogames demais e nado." }
+  ]
+}
