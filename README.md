@@ -1,7 +1,5 @@
 # ZEQLOUS
 
-Aiden's corner of the internet: grungy y2k stars on a dot-matrix screen, with blackletter and plain old windows. The menu sits under the username on the first page and along the top of the others. Every page fits on one screen, with nothing to scroll.
-
 Built with SvelteKit 3 (Svelte 5), Tailwind CSS 4 and Vite, exported as a static site and deployed to GitHub Pages.
 
 ## Writing things in
