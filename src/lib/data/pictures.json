@@ -1,0 +1,67 @@
+{
+  "apex": [
+    { "file": "apex-firstheirloom-luckydrop", "caption": "first heirloom, a lucky drop" },
+    { "file": "godzillaheirloom-first-bought-heirloom-sigh", "caption": "first heirloom I bought (sigh)" },
+    { "file": "apex-goodgame-stats", "caption": "good game" },
+    { "file": "triple-caustic-wildcard", "caption": "triple Caustic in Wildcard" },
+    { "file": "wildcard-tinymode-glitch", "caption": "tiny mode glitch in Wildcard" },
+    { "file": "early-apex-stats-screenshot", "caption": "early stats, November 2023" }
+  ],
+  "destiny": [
+    { "file": "destiny2-env4", "caption": "looked cool" },
+    { "file": "destiny2-build", "caption": "my build" },
+    { "file": "destiny2-env3", "caption": "looked cool" },
+    { "file": "destiny2-environment", "caption": "looked cool" },
+    { "file": "destiny2-env2", "caption": "looked cool" },
+    { "file": "destiny2-guardian-rankup-withfriends", "caption": "guardian rank up with friends" },
+    { "file": "destiny2-emote", "caption": "emote" },
+    { "file": "destiny2-cutscene-renegades", "caption": "Renegades cutscene" }
+  ],
+  "drg": [
+    { "file": "drg-gold-crater", "caption": "gold crater" },
+    { "file": "drg-explosionfun", "caption": "explosion fun" },
+    { "file": "drg-the-flare-hole", "caption": "the flare hole" },
+    { "file": "drg-the-oil-fields", "caption": "the oil fields" },
+    { "file": "drg-the-oil-fields-2", "caption": "the oil fields" },
+    { "file": "drg-jettyboot-high-score-117", "caption": "Jetty Boot high score: 117" },
+    { "file": "drg-modded-huge-crater", "caption": "modded: huge crater" },
+    { "file": "drg-modded-way-too-much-xp", "caption": "modded: way too much XP" },
+    { "file": "drg-in-goatsim3", "caption": "DRG in Goat Simulator 3" },
+    { "file": "drg-survivors-weirdmapgeneration", "caption": "DRG Survivor: weird map generation" }
+  ],
+  "lego": [
+    { "file": "favorite-lego-game-potc", "caption": "favorite LEGO game: Pirates of the Caribbean" }
+  ],
+  "subnautica": [
+    { "file": "subnautica2-env", "caption": "Subnautica 2, looked cool" },
+    { "file": "subnautica2-env2", "caption": "Subnautica 2, looked cool" }
+  ],
+  "deltarune": [
+    { "file": "deltarune-need-to-keep-playing", "caption": "need to keep playing" }
+  ],
+  "grounded": [
+    { "file": "grounded-air-launch-glitch", "caption": "air launch glitch" }
+  ],
+  "celeste": [
+    { "file": "celeste-first-completion", "caption": "first completion" }
+  ],
+  "sons-of-the-forest": [
+    { "file": "sonsoftheforest-env2-paraglider-is-fun", "caption": "paraglider is fun" },
+    { "file": "sonsoftheforest-env1", "caption": "looked cool" }
+  ],
+  "getting-over-it": [
+    { "file": "getting-over-it-51st-run", "caption": "51st run" }
+  ],
+  "apex-masters": [
+    { "file": "masters-1-firsttimemasters", "caption": "first time in Masters" },
+    { "file": "masters-1", "caption": "Masters #1" },
+    { "file": "masters-2", "caption": "Masters #2" },
+    { "file": "masters-1-2", "caption": "stats for Masters #1 and #2" },
+    { "file": "masters-3-4", "caption": "stats for Masters #3 and #4" },
+    { "file": "masters-playingzone-sofun", "caption": "playing zone, so fun" },
+    { "file": "masters-5", "caption": "Masters #5" }
+  ],
+  "lego-100": [
+    { "file": "favorite-lego-game-potc", "caption": "Pirates of the Caribbean at 100%" }
+  ]
+}

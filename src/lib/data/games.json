@@ -1,16 +1,216 @@
-[
-  { "name": "Apex Legends", "hours": 2000, "platform": "PC", "rank": "Masters x5", "featured": true, "take": "" },
-  { "name": "Minecraft (Bedrock PvP)", "hours": 2400, "platform": "Bedrock", "rank": "Hive SkyWars #3 monthly", "featured": true, "take": "" },
-  { "name": "Deep Rock Galactic", "hours": 800, "platform": "PC", "featured": true, "take": "" },
-  { "name": "Destiny 1 & 2", "hours": 900, "platform": "PS4 + PC", "note": "~600h PS4, 300h Steam", "featured": true, "take": "" },
-  { "name": "LEGO games (28 titles)", "hours": 700, "platform": "PC", "rank": "All 100%", "featured": true, "take": "" },
-  { "name": "Subnautica / Below Zero / 2", "platform": "PC", "take": "" },
-  { "name": "Undertale", "platform": "PC", "take": "" },
-  { "name": "Deltarune", "platform": "PC", "note": "Paused at the end of Chapter 2", "take": "" },
-  { "name": "Risk of Rain 2", "platform": "PC", "take": "" },
-  { "name": "No, I'm not a Human", "platform": "PC", "take": "" },
-  { "name": "Grounded", "platform": "PC", "take": "" },
-  { "name": "Terraria", "platform": "PC", "take": "" },
-  { "name": "Stardew Valley", "platform": "PC", "take": "" },
-  { "name": "Getting Over It", "platform": "PC", "rank": "Beaten 50 times", "take": "" }
-]
+{
+  "rankedBy": "by hours played",
+  "main": [
+    {
+      "id": "minecraft",
+      "name": "Minecraft Bedrock PvP",
+      "platform": "Bedrock Edition - Hive",
+      "about": "Minecraft leaderboard/stat grinding: short matches on public servers where movement, aim and quick building decide the fight.",
+      "take": "It was really fun, or captivating rather, to grind out, but once I was good enough it just felt like beating up toddlers (bc the players were literally like 12, hence my reason for switching to Apex)",
+      "rating": "8/10, but the servers are basically dead now and probably won't go back to how they were",
+      "facts": {
+        "hours": "~2,400",
+        "main server": "The Hive"
+      }
+    },
+    {
+      "id": "apex",
+      "name": "Apex Legends",
+      "platform": "PC",
+      "about": "Trios-only battle royale built on fast movement. Every legend has different abilities, last team alive wins.",
+      "steam": {
+        "app": 1172470,
+        "about": "Apex Legends is the award-winning, free-to-play Hero Shooter from Respawn Entertainment. Master an ever-growing roster of legendary characters with powerful abilities, and experience strategic squad play and innovative gameplay in the next evolution of Hero Shooter and Battle Royale."
+      },
+      "take": "It's really fun to play with friends, but oml has it fallen from grace. It's kinda always been a sweaty game due to high skill-ceiling movement, recoil/aim training, etc., but oh my goodness you don't stand a chance in any lobby if you're under 500-1k hours.",
+      "rating": "9/10 for addictiveness",
+      "facts": {
+        "hours": "about 2,000"
+      }
+    },
+    {
+      "id": "destiny",
+      "name": "Destiny 1 & 2",
+      "platform": "PS4, PC",
+      "about": "Live-service sci-fi shooter made around builds, classes, abilities and weapons, 1-6 player dungeons/raids/pvp matches/etc.",
+      "steam": {
+        "app": 1085660,
+        "about": "Explore the mysteries of Sol and experience exhilarating first-person shooter combat in Destiny 2. Unlock powerful abilities and collect unique gear across story missions, co-op, and PvP modes."
+      },
+      "take": "It's always been fun, and it's always had really bad management by Bungie. Would be literally the best game ever if Bungie wasn't being ran for profit.",
+      "rating": "7/10",
+      "facts": {
+        "hours": "about 900",
+        "on PS4": "about 600 hours",
+        "on Steam": "about 300 hours"
+      }
+    },
+    {
+      "id": "drg",
+      "name": "Deep Rock Galactic",
+      "platform": "PC",
+      "about": "Four-player co-op, space dwarves dig through destructible caves, fill a quota and fight their way back to the drop pod.",
+      "steam": {
+        "app": 548430,
+        "about": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!"
+      },
+      "take": "Super fun",
+      "rating": "",
+      "facts": {
+        "hours": "about 800"
+      }
+    },
+    {
+      "id": "lego",
+      "name": "LEGO games",
+      "platform": "PC",
+      "about": "No introduction needed. Lego games have been around decades now, and span from smaller puzzle rooms to open-world multi-planet spaces to explore and collect a bunch of bricks, studs, and other stuffs. Some take around 10 hours to complete, the Star Wars Skywalker Saga took me around 100.",
+      "take": "Some of them super fun, some super boring; it's a very mixed bag.",
+      "rating": "I have a bunch of ratings on my steam account under 'reviews'",
+      "facts": {
+        "hours": "about 700",
+        "titles played": "28"
+      }
+    }
+  ],
+  "enjoyed": [
+    {
+      "id": "subnautica",
+      "name": "Subnautica series",
+      "platform": "PC",
+      "steam": {
+        "app": 264710,
+        "about": "Descend into the depths of an alien underwater world filled with wonder and peril. Craft equipment, pilot submarines and out-smart wildlife to explore lush coral reefs, volcanoes, cave systems, and more - all while trying to survive."
+      },
+      "take": "Literally one of the best games ever. I've beaten the first game probably 5 times, Below Zero up to 10 now, and Subnautica 2 twice (though I'm somewhat critical of their progress so far and beginning early access)",
+      "rating": "10/10",
+      "facts": {
+        "hours": "90 in both Subnautica and Below Zero, 15 in S2"
+      }
+    },
+    {
+      "id": "undertale",
+      "name": "Undertale",
+      "platform": "PC",
+      "steam": {
+        "app": 391540,
+        "about": "UNDERTALE! The RPG game where you don't have to destroy anyone."
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    },
+    {
+      "id": "deltarune",
+      "name": "Deltarune",
+      "platform": "PC",
+      "steam": {
+        "app": 1671210,
+        "about": "Dive into the parallel story to UNDERTALE! Fight or spare your way through action-packed battles as you explore a mysterious world alongside an endearing cast of new and familiar characters. Chapters 1-5 are available now, with more planned as free updates!"
+      },
+      "take": "",
+      "rating": "",
+      "facts": {
+        "progress": "end of Chapter 2"
+      }
+    },
+    {
+      "id": "ror2",
+      "name": "Risk of Rain 2",
+      "platform": "PC",
+      "steam": {
+        "app": 632360,
+        "about": "Escape a chaotic alien planet by fighting through hordes of frenzied monsters – with your friends, or on your own. Combine loot in surprising ways and master each character until you become the havoc you feared upon your first crash landing."
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    },
+    {
+      "id": "not-a-human",
+      "name": "No, I'm not a Human",
+      "platform": "PC",
+      "steam": {
+        "app": 3180070,
+        "about": "WARNING. Stay inside. Lock your doors. Close the blinds. Only let humans in. Eliminate all Visitors. An anxiety horror about paranoia in the End of Times."
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    },
+    {
+      "id": "grounded",
+      "name": "Grounded",
+      "platform": "PC",
+      "steam": {
+        "app": 962130,
+        "about": "The world is a vast, beautiful and dangerous place – especially when you have been shrunk to the size of an ant. Can you thrive alongside the hordes of giant insects, fighting to survive the perils of the backyard?"
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    },
+    {
+      "id": "terraria",
+      "name": "Terraria",
+      "platform": "PC",
+      "steam": {
+        "app": 105600,
+        "about": "Dig, fight, explore, build! Nothing is impossible in this action-packed adventure game."
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    },
+    {
+      "id": "stardew",
+      "name": "Stardew Valley",
+      "platform": "PC",
+      "steam": {
+        "app": 413150,
+        "about": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?"
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    },
+    {
+      "id": "getting-over-it",
+      "name": "Getting Over It",
+      "platform": "PC",
+      "steam": {
+        "app": 240720,
+        "about": "A game I made for a certain kind of person. To hurt them."
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste",
+      "platform": "PC",
+      "steam": {
+        "app": 504230,
+        "about": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain."
+      },
+      "take": "",
+      "rating": "",
+      "facts": {
+        "first clear": "6h 13m, 1,160 deaths"
+      }
+    },
+    {
+      "id": "sons-of-the-forest",
+      "name": "Sons of the Forest",
+      "platform": "PC",
+      "steam": {
+        "app": 1326470,
+        "about": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
+      },
+      "take": "",
+      "rating": "",
+      "facts": {}
+    }
+  ]
+}

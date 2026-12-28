@@ -1,58 +1,107 @@
 {
-  "name": "Aiden Oltman",
+  "name": "Aiden",
   "handle": "ZEQLOUS",
-  "tagline": "Do it. Then do it faster.",
-  "role": "Software Engineering student @ University of Nebraska-Lincoln ('29)",
-  "lookingFor": "Looking for a software engineering internship.",
-  "about": [
-    "B.S. Software Engineering at UNL, 3.73 GPA.",
-    "Focused on full-stack web, backend engineering, and data systems.",
-    "Started with a Java course in high school; now building personal and portfolio apps, increasingly with agentic coding tools."
+  "me": [
+    "I'm Aiden, a sophomore Software Engineer at the University of Nebraska-Lincoln, class of '29.",
+    "I mainly enjoy designing apps (UI/UX), but doing that requires a bunch of programming so I'm in SWE. AI's blowing everything up so idk anymore I just started using it. I don't really know what I'm doing."
   ],
-  "skills": {
-    "Languages": ["Java", "Python", "SQL", "JavaScript", "TypeScript", "HTML/CSS"],
-    "Frameworks & data": ["React", "Svelte", "Kivy", "MySQL", "Firebase Firestore", "REST APIs"],
-    "Tools": ["Git", "GitHub Actions", "Maven", "JUnit"]
+  "facts": {
+    "major": "Software Engineering",
+    "also into": "swimming"
   },
+  "topGames": [
+    "minecraft",
+    "apex",
+    "drg"
+  ],
+  "socials": [
+    {
+      "name": "github",
+      "url": "https://github.com/zeqlous"
+    },
+    {
+      "name": "discord",
+      "handle": "@zeqlous"
+    },
+    {
+      "name": "email",
+      "url": "mailto:aidenoltman@gmail.com"
+    }
+  ],
   "projects": [
     {
+      "id": "cork",
       "name": "Cork",
-      "blurb": "Real-time marketplace board rebuilt in React + TypeScript with typed Firestore models, live sync, and CI/CD to GitHub Pages.",
-      "tags": ["TypeScript", "React", "Firestore"],
+      "blurb": "A real-time bulletin board where anyone can pin listings as flippable polaroids. New posts appear live for every visitor, and server-side rules check and rate-limit every write.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Firestore",
+        "Vitest"
+      ],
+      "purpose": "",
       "repo": "https://github.com/zeqlous/Cork",
       "demo": "https://zeqlous.github.io/Cork/"
     },
     {
+      "id": "pack-opener",
       "name": "Pack-Opener",
-      "blurb": "Weighted-probability loot pack simulator with rarity tiers and live inventory state.",
-      "tags": ["JavaScript", "HTML", "CSS"],
+      "blurb": "An Apex Legends pack simulator. Open packs, replay past events, and run exact odds or Monte Carlo simulations on up to 200k virtual players.",
+      "stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Web Audio"
+      ],
+      "purpose": "To show what a collection event really costs before you spend.",
       "repo": "https://github.com/zeqlous/Pack-Opener",
       "demo": "https://zeqlous.github.io/Pack-Opener/"
     },
     {
-      "name": "Burn Plan Evaluator",
-      "blurb": "Rule-based engine validating burn plans against 10+ weather and safety constraints; 100% statement coverage in JUnit. Team of 6, private.",
-      "tags": ["Java", "Maven", "JUnit"]
-    },
-    {
-      "name": "EcoGuardian",
-      "blurb": "Kivy app pulling NASA EONET and OpenAQ data into a 9-table MySQL schema to score environmental health 0-100. Team of 4, private.",
-      "tags": ["Python", "Kivy", "MySQL"]
+      "id": "zeqlous-website",
+      "name": "This website",
+      "blurb": "The site you are on. The stars behind everything are drawn live, lamp by lamp, with no image files.",
+      "stack": [
+        "SvelteKit",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "purpose": "",
+      "repo": "https://github.com/zeqlous/ZeqlousWebsite"
     }
   ],
-  "links": {
-    "github": "https://github.com/zeqlous",
-    "linkedin": "https://linkedin.com/in/aidenoltman",
-    "email": "aidenoltman@gmail.com"
+  "swimming": [
+    "I really like swimming, but haven't done much since high school (graduated May 2025). First two years of high school on JV, last two on Varsity.",
+    "My favorite race is the 50yd freestyle. I made it to state in a 200 relay in my last year (technically also the year before, but as an alternate for the relay T-T)."
+  ],
+  "swimTimes": {
+    "50yd freestyle": "23.98 s",
+    "100yd freestyle": "53.56 s"
   },
-  "athletics": [
-    { "sport": "Swimming", "note": "The one I actually cared about." },
-    { "sport": "Track", "note": "" },
-    { "sport": "Cross-country", "note": "" }
+  "otherSports": [
+    "basketball",
+    "football",
+    "flag football",
+    "soccer",
+    "gymnastics",
+    "track",
+    "cross-country",
+    "biking"
   ],
   "languages": [
-    { "code": "EN", "name": "English", "level": "Native", "blurb": "I build things, play way too many games, and swim." },
-    { "code": "ES", "name": "Español", "level": "Conversational-ish (5 years)", "blurb": "Construyo cosas, juego demasiados videojuegos y nado." },
-    { "code": "PT", "name": "Português", "level": "Reading, barely", "blurb": "Eu construo coisas, jogo videogames demais e nado." }
-  ]
+    {
+      "name": "English",
+      "level": "native"
+    },
+    {
+      "name": "Español",
+      "level": "conversational-ish, 5 years"
+    },
+    {
+      "name": "Português",
+      "level": "some reading"
+    }
+  ],
+  "editing": "I've done some video editing in After Effects and a couple of other editors.",
+  "videos": []
 }

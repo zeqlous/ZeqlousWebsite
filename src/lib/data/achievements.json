@@ -1,6 +1,15 @@
 [
-  { "title": "Getting Over It, 50 times", "game": "Getting Over It", "story": "A feat of nature.", "date": "", "proof": "" },
-  { "title": "Masters, five times", "game": "Apex Legends", "story": "Five seasons at Masters over ~2,000 hours.", "date": "", "proof": "" },
-  { "title": "#3 monthly on Hive SkyWars", "game": "Minecraft Bedrock", "story": "Played the night the leaderboard reset.", "date": "", "proof": "" },
-  { "title": "28 LEGO games at 100%", "game": "LEGO series", "story": "~700 hours, tracked in a spreadsheet.", "date": "", "proof": "" }
+  {
+    "id": "apex-masters", "mark": "5x", "title": "Apex Legends Masters, five times", "short": "Apex Masters", "story": "Five splits Masters.", "date": "First: 03-24-2026",
+    "format": "splits",
+    "groups": [
+      { "mark": "1 + 2", "title": "season 28", "files": ["masters-1-firsttimemasters", "masters-1", "masters-2", "masters-1-2"] },
+      { "mark": "3 + 4", "title": "season 29", "files": ["masters-3-4"] },
+      { "mark": "5", "title": "", "files": ["masters-5"] },
+      { "mark": "", "title": "playing zone, so fun", "files": ["masters-playingzone-sofun"] }
+    ]
+  },
+  { "id": "hive-skywars", "mark": "#3", "title": "#3 monthly on Hive SkyWars", "short": "Hive SkyWars", "story": "Played the night the leaderboard reset, so not like I was actually that high, but I count it.", "date": "" },
+  { "id": "lego-100", "mark": "28", "title": "28 LEGO games at 100%", "short": "LEGO games", "story": "Every one finished completely, tracked in a spreadsheet.", "date": "August 2024", "format": "lego" },
+  { "id": "getting-over-it", "mark": "50x", "title": "Getting Over It, 50 times", "short": "Getting Over It", "story": "Playing this game after the 5th time was therapeutic. Once you know what you're doing it's like redemption runs to make up for how bad the first couple were.", "date": "11-04-2024" }
 ]

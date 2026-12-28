@@ -4,8 +4,8 @@
 </script>
 
 <svelte:head>
-	<title>ZEQLOUS | Aiden Oltman</title>
-	<meta name="description" content="Aiden Oltman (ZEQLOUS): software engineering student, gamer, swimmer." />
+	<title>zeqlous</title>
+	<meta name="description" content="Aiden's corner of the internet: games, music, swimming, and things I've made." />
 </svelte:head>
 
 {@render children()}

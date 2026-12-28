@@ -4,13 +4,17 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "shrink": "node scripts/shrink.mjs"
   },
   "devDependencies": {
+    "@fontsource-variable/grenze-gotisch": "^6.0.1",
+    "@fontsource-variable/handjet": "^6.0.1",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.5",
+    "sharp": "^0.35.6",
     "svelte": "^5.61.1",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.4"

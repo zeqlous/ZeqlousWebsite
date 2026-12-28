@@ -1,0 +1,66 @@
+{
+  "taste": "",
+  "genres": ["trap metal", "classical"],
+  "artists": ["Derek Pope", "Odetari", "Yeat", "Cigarettes After Sex", "Radiohead", "Lil Darkie", "GODHANDUSA", "shteppi", "ISSBROKIE"],
+  "discs": [
+    {
+      "id": "favorites",
+      "label": "All-time favorites",
+      "tracks": [
+        {
+          "title": "Nice Shoes",
+          "by": "Steve Lacy",
+          "url": "https://www.youtube.com/watch?v=-p7B8EKRRNc",
+          "why": "There's a lot of reflection (you'll find that the inclusion of 'reflection' dictates a lot of which artists/songs I like). When I found the song I was kinda reorienting how I saw connections with other people during my first year in college, so navigating new and refactoring old relationships was quite the process, and this song captures that for me. Side Note: When I first found this song I think I had over 300 listens within the first week."
+        },
+        {
+          "title": "Show Me Some",
+          "by": "Derek Pope",
+          "url": "https://www.youtube.com/watch?v=TLlj5t8Dv2I",
+          "why": "I love Derek for his lyrics on self-reflection and the dread he encapsulates with references to things/trends you see around you day-to-day. This just happens to be my favorite recent song of his."
+        },
+        {
+          "title": "Went Wrong",
+          "by": "Yeat & 070 Shake",
+          "url": "https://www.youtube.com/watch?v=jE8LjaD684g",
+          "why": "For the dread"
+        },
+        {
+          "title": "Every Living Breathing Moment",
+          "by": "Taylor Do Blues",
+          "url": "https://www.youtube.com/watch?v=vdwZIT5ywIU",
+          "why": "Time spent regretting is time not spent living."
+        },
+        {
+          "title": "",
+          "by": "",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "id": "soundtracks",
+      "label": "game soundtracks",
+      "tracks": [
+        {
+          "title": "Risk of Rain 2: Survivors of the Void",
+          "by": "Chris Christodoulou",
+          "url": "https://www.youtube.com/watch?v=rdnpdJXgV0Q&list=PLLDf8Bnp1K1KJK4Rv2dsW5m9DPGQEOLJk",
+          "why": "I like how dreadful they all make you feel. I love cosmic horror and the eldritch beasts feeling this game has in its overwhelmingly large spaces (literally space but also just large levels). 'Who Can Fathom the Soundless Depths' is easily my favorite from this soundtrack."
+        },
+        {
+          "title": "Subnautica Soundtrack",
+          "by": "Simon Chylinski",
+          "url": "https://www.youtube.com/watch?v=aT9_-P7N950",
+          "why": "Alright, separating art from the artist here. The Subnautica team even recently removed Simon from their yt page because he's an actual idiot lmao. Basically he went the Notch route and the team fired him/stopped contracting him permanently. Now about the actual music, I think it would've been great if Simon was a normal human being and kept making music for Subnautica because his ambience and creation of environment through long chords (I forgot what the actual term for that is), but we can't have nice things when it comes to wildly successful video games I guess."
+        },
+        {
+          "title": "The Tale of a Cruel World (Calamity Original Game Soundtrack)",
+          "by": "DM DOKURO",
+          "url": "https://www.youtube.com/watch?v=b8A_FGr4Pjo",
+          "why": "It's just beautiful. I've never heard something as grand as this, and ofc it's for terraria."
+        }
+      ]
+    }
+  ]
+}

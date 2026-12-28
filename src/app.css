@@ -1,53 +1,214 @@
+@import '@fontsource-variable/grenze-gotisch';
+@import '@fontsource-variable/handjet';
 @import 'tailwindcss';
 
-@theme {
-	--font-mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
-	--color-sea: #7dd3fc;
-	--color-glow: #5eead4;
+/* Handjet crosses its zeros, which makes 50 look like 58. This is one glyph: its own plain O, as a zero. */
+@font-face {
+	font-family: 'Handjet Plain Zero';
+	src: url('#lib/fonts/handjet-plain-zero.woff2') format('woff2-variations');
+	font-weight: 100 900;
+	font-display: swap;
+	unicode-range: U+30;
 }
 
-html {
-	background: #01060c;
-	color: #e2e8f0;
-	scroll-behavior: smooth;
+:root {
+	--black: #050506;
+	--lit: #f3f3ef;
+	--ash: #a39a90;
+	--red: #b4101c; /* behind white text */
+	--glare: #ef2b38; /* red text and lines on black */
+	--gothic: 'Grenze Gotisch Variable', serif;
+	--pixel: 'Handjet Plain Zero', 'Handjet Variable', monospace;
 }
 
+html,
 body {
-	font-family: system-ui, 'Segoe UI', sans-serif;
-	-webkit-font-smoothing: antialiased;
+	height: 100%;
+	overflow: hidden;
+	background: var(--black);
+}
+body {
+	font-family: Tahoma, Verdana, 'DejaVu Sans', Geneva, sans-serif;
+	line-height: 1.45;
+	color: var(--lit);
 }
 
-@media (prefers-reduced-motion: reduce) {
-	html {
-		scroll-behavior: auto;
+/* ---------- a section: `fit` picks its font size, everything inside is in em ---------- */
+.fit {
+	container-type: size;
+	position: relative;
+	width: 100%;
+	height: 100%;
+	/* close to what `fit` will choose, for the moment before scripts run */
+	font-size: clamp(11px, min(1.25vw, 2dvh), 32px);
+	overflow: hidden;
+	overflow-wrap: break-word;
+}
+@media (max-aspect-ratio: 9/10) {
+	.fit {
+		font-size: clamp(11px, min(3.9vw, 1.9dvh), 32px);
 	}
 }
 
-/* translucent "dive computer" panel */
-.panel {
-	background: rgb(2 12 24 / 0.55);
-	backdrop-filter: blur(6px);
-	border: 1px solid rgb(125 211 252 / 0.15);
-	border-radius: 0.75rem;
+/* Blackletter shown on a dot-matrix screen. The padding is there because masks cut off tails. */
+.gothic {
+	--dot: max(4px, 0.038em);
+	--dot: max(4px, round(0.038em, 1px));
+	display: block;
+	width: fit-content;
+	padding: 0.08em 0.04em 0.22em;
+	margin: -0.08em -0.04em -0.1em;
+	font-family: var(--gothic);
+	font-weight: 750;
+	line-height: 0.85;
+	mask:
+		repeating-linear-gradient(0deg, #000 0 calc(var(--dot) - 1px), rgb(0 0 0 / 0.35) 0 var(--dot)),
+		repeating-linear-gradient(90deg, #000 0 calc(var(--dot) - 1px), rgb(0 0 0 / 0.35) 0 var(--dot));
+	mask-composite: intersect;
+}
+/* too small for the dots to read */
+.gothic.small {
+	mask: none;
+}
+.glow {
+	filter: drop-shadow(0 0 0.5em rgb(255 255 255 / 0.4));
+}
+h1 .gothic {
+	font-size: 5em;
+}
+.pixel {
+	font-family: var(--pixel);
+	font-weight: 480;
+	line-height: 1.1;
+}
+h2.pixel {
+	font-size: 1.7em;
+	font-weight: 600;
 }
 
-.hud-btn {
-	font-family: var(--font-mono);
-	font-size: 0.75rem;
-	padding: 0.35rem 0.75rem;
-	border: 1px solid rgb(125 211 252 / 0.3);
-	border-radius: 999px;
-	background: rgb(2 12 24 / 0.6);
-	color: var(--color-sea);
+/* All the write-ups share one spot, so switching between them never changes the layout. */
+.stack {
+	display: grid;
+}
+.stack > * {
+	grid-area: 1 / 1;
+	min-width: 0;
+}
+.stack > :not(.on) {
+	visibility: hidden;
+}
+
+/* things you can choose, and links */
+button {
 	cursor: pointer;
+	text-align: left;
 }
-.hud-btn:hover,
-.hud-btn[aria-pressed='true'] {
-	background: rgb(125 211 252 / 0.15);
+.pick {
+	padding: 0.05em 0.35em 0.1em;
+	margin-left: -0.35em;
+}
+.pick:hover {
+	color: var(--glare);
+}
+.pick[aria-pressed='true'] {
+	color: #fff;
+	background: var(--red);
+}
+.link {
+	font-family: var(--pixel);
+	font-weight: 550;
+	font-size: 1.45em;
+	line-height: 1.15;
+	text-decoration: underline;
+	text-underline-offset: 0.18em;
+	text-decoration-thickness: 1px;
+}
+.link:hover {
+	color: #fff;
+	background: var(--red);
+	text-decoration: none;
+}
+.links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3em 1.3em;
 }
 
-a:focus-visible,
-button:focus-visible {
-	outline: 2px solid var(--color-glow);
-	outline-offset: 2px;
+/* a plain old window: hairline border, title bar */
+.window {
+	border: 1px solid var(--lit);
+	background: var(--black);
+}
+.bar {
+	padding: 0.1em 0.5em 0.15em;
+	font-family: var(--pixel);
+	font-weight: 600;
+	font-size: 1.25em;
+	line-height: 1.2;
+	color: var(--black);
+	background: var(--lit);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+/* the writing inside one */
+.pane {
+	padding: 1em 1.2em 1.2em;
+}
+
+/* the top of every page but the first: its name, and what there is to choose from */
+.head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.6em 2.5em;
+}
+.page-grid {
+	min-height: 100%;
+	display: grid;
+	gap: 1.4em;
+	padding: 1.4em 2.4em 2em;
+}
+@media (max-aspect-ratio: 9/10) {
+	.page-grid {
+		gap: 0.9em;
+		padding: 0.9em 1em 1.1em;
+	}
+	.pane {
+		padding: 0.6em 0.8em 0.8em;
+	}
+	.page-grid h1 .gothic {
+		font-size: 3.8em;
+	}
+}
+@media (max-height: 480px) and (min-aspect-ratio: 9/10) {
+	.page-grid {
+		gap: 0.7em;
+		padding: 0.6em 1.4em 0.9em;
+	}
+	.pane {
+		padding: 0.5em 0.9em 0.7em;
+	}
+	.page-grid h1 .gothic {
+		font-size: 3em;
+	}
+}
+
+/* only ever shown while running `npm run dev` */
+.hint {
+	padding: 0.1em 0.5em;
+	border: 1px dashed var(--ash);
+	font-size: 0.8em;
+	color: var(--ash);
+	width: fit-content;
+}
+
+::selection {
+	background: var(--red);
+	color: #fff;
+}
+:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 3px;
 }
