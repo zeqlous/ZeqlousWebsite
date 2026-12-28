@@ -32,7 +32,7 @@
     {
       "id": "cork",
       "name": "Cork",
-      "blurb": "A real-time bulletin board where anyone can pin listings as flippable polaroids. New posts appear live for every visitor, and server-side rules check and rate-limit every write.",
+      "blurb": "A live corkboard where friends pin game screenshots, art, and other cool things. Anyone can look around, but pinning takes an invite code.",
       "stack": [
         "React",
         "TypeScript",
@@ -41,7 +41,8 @@
       ],
       "purpose": "",
       "repo": "https://github.com/zeqlous/Cork",
-      "demo": "https://zeqlous.github.io/Cork/"
+      "demo": "https://zeqlous.github.io/Cork/",
+      "preview": "https://raw.githubusercontent.com/zeqlous/Cork/main/public/screenshot.png"
     },
     {
       "id": "pack-opener",
@@ -55,7 +56,14 @@
       ],
       "purpose": "To show what a collection event really costs before you spend.",
       "repo": "https://github.com/zeqlous/Pack-Opener",
-      "demo": "https://zeqlous.github.io/Pack-Opener/"
+      "demo": "https://zeqlous.github.io/Pack-Opener/",
+      "preview": "https://raw.githubusercontent.com/zeqlous/Pack-Opener/main/docs/preview.png",
+      "crop": [
+        0,
+        3.5,
+        11,
+        3.5
+      ]
     },
     {
       "id": "zeqlous-website",

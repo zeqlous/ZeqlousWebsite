@@ -2,13 +2,16 @@
 	import { isClip } from '#lib/pieces.js';
 	// A picture or clip that is always shown whole: it grows or shrinks to the room it is given
 	// and is never cropped or stretched. Pictures fade in once they have loaded.
-	let { src, fallback = '', alt = '', bar = '', href = '', ratio: guess = 1.5, children } = $props();
+	// `crop` is the exception: percentages to trim off the top, right, bottom and left.
+	let { src, fallback = '', alt = '', bar = '', href = '', ratio: guess = 1.5, crop = [0, 0, 0, 0], children } = $props();
 
 	let img = $state();
 	let size = $state(null);
 	let failed = $state(false);
 	const clip = $derived(isClip(src));
-	const ratio = $derived(size ? size.w / size.h : guess);
+	const kept = $derived({ w: 1 - (crop[1] + crop[3]) / 100, h: 1 - (crop[0] + crop[2]) / 100 });
+	const ratio = $derived(size ? (size.w * kept.w) / (size.h * kept.h) : guess);
+	const place = $derived(`width: ${100 / kept.w}%; height: ${100 / kept.h}%; left: ${-crop[3] / kept.w}%; top: ${-crop[0] / kept.h}%`);
 
 	function loaded() {
 		if (!img) return; // the visitor has already moved on
@@ -35,7 +38,7 @@
 				<!-- svelte-ignore a11y_media_has_caption -->
 				<video {src} controls muted loop playsinline preload="metadata" aria-label={alt} onloadedmetadata={(e) => (size = { w: e.target.videoWidth, h: e.target.videoHeight })}></video>
 			{:else}
-				{#snippet picture()}<img bind:this={img} class:ready={size || failed} src={failed && fallback ? fallback : src} {alt} onload={loaded} onerror={() => (failed = true)} />{/snippet}
+				{#snippet picture()}<img bind:this={img} class:ready={size || failed} style={place} src={failed && fallback ? fallback : src} {alt} onload={loaded} onerror={() => (failed = true)} />{/snippet}
 				{#if href}<a {href} target="_blank" rel="noopener">{@render picture()}</a>{:else}{@render picture()}{/if}
 			{/if}
 		</div>
@@ -71,12 +74,14 @@
 	}
 	.glass {
 		position: relative;
+		overflow: hidden;
 		aspect-ratio: var(--ratio);
 	}
 	img,
 	video {
 		position: absolute;
 		inset: 0;
+		max-width: none;
 		width: 100%;
 		height: 100%;
 	}

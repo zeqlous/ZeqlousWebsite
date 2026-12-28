@@ -20,7 +20,7 @@
 	</div>
 	<div class="main">
 		{#key project.id}
-			<Media id={project.id} name={project.name} bar={address} href={project.demo ?? project.repo} scene="tunnel" />
+			<Media id={project.id} name={project.name} bar={address} href={project.demo ?? project.repo} live={project.preview} crop={project.crop} scene="tunnel" />
 		{/key}
 	</div>
 	<div class="window words">

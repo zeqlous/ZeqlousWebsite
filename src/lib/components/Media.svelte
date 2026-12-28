@@ -2,7 +2,8 @@
 	import { picturesFor } from '#lib/pieces.js';
 	import Picture from './Picture.svelte';
 	// Everything in src/lib/pieces for one id, one at a time. With nothing there yet, a scene plays.
-	let { id, name, bar = '', href = '', scene, ratio = 16 / 9 } = $props();
+	// `live` is a picture kept somewhere else; the file here stands in if it can't be reached.
+	let { id, name, bar = '', href = '', scene, ratio = 16 / 9, live = '', crop } = $props();
 	const files = $derived(picturesFor(id));
 	let shown = $state(0);
 	const file = $derived(files[shown]);
@@ -18,7 +19,7 @@
 {/snippet}
 
 {#if file}
-	<Picture src={file.url} bar={file.caption || bar} {ratio} alt={file.caption ? `${name}: ${file.caption}` : name} href={href || file.url} children={files.length > 1 ? pager : undefined} />
+	<Picture src={live || file.url} fallback={live && file.url} {crop} bar={file.caption || bar} {ratio} alt={file.caption ? `${name}: ${file.caption}` : name} href={href || file.url} children={files.length > 1 ? pager : undefined} />
 {:else}
 	<div class="scene" data-scene={scene}></div>
 {/if}
